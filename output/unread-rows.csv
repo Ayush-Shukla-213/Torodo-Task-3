@@ -1,0 +1,27 @@
+row_no,venue,date,time,court,customer,reason
+367,vijaynagar,02/01/2027,7-6 pm,Box-1,Deepak + friends,Time could not be read as valid whole-hour slot(s) within the maximum three-hour duration.
+381,Rau,32/12/2026,5pm-6pm,5s,Aditi (corporate),Date or recurring-booking date could not be read using the documented date rules.
+383,VN,09/01/2027,5-6 pm,,Sai,Venue/court combination is not present in the configured venue list.
+386,PL,30 Feb,20-21,Terrace,Rekha (college group),Date or recurring-booking date could not be read using the documented date rules.
+391,Vijay Nagar,02/01/2027,8pm-10pm,box1,Varun,Phone number is missing or does not match the Indian mobile-number validation rule.
+399,VN,15 Mar,09:00-10:00,Cricket 2,Farhan,Date or recurring-booking date could not be read using the documented date rules.
+403,RAU,4 Jan,9pm-10pm,Badminton,Harsh + friends,Venue/court combination is not present in the configured venue list.
+424,Rau,2-Jan-27,9pm-1am,Box,Siddharth + friends,Time could not be read as valid whole-hour slot(s) within the maximum three-hour duration.
+425,VN,15/12/2026,12-1 pm,Box 3,Ananya (office team),Venue/court combination is not present in the configured venue list.
+429,vijaynagar,31/12/2026,7-8 am,Cricket 1,Bhavna B'day,Phone number is missing or does not match the Indian mobile-number validation rule.
+433,Bhawarkua,20/01/2027,06:00-07:00,Box 1,Uday (office team),Venue/court combination is not present in the configured venue list.
+435,VN,12/01/27,21:00-22:00,Box-2,Yash - 10 players,Phone number is missing or does not match the Indian mobile-number validation rule.
+449,PL,2026-12-16,07:00-08:00,rooftop,Pooja B'day,Phone number is missing or does not match the Indian mobile-number validation rule.
+452,RAU,30 Dec,9pm-10pm,cricket,Manav + friends,Phone number is missing or does not match the Indian mobile-number validation rule.
+454,vijaynagar,28/12/2026,5-6 pm,Box-1,Manav,Phone number is missing or does not match the Indian mobile-number validation rule.
+456,Rau,4-Jan-27,5-9 pm,Football,Harsh + friends,Time could not be read as valid whole-hour slot(s) within the maximum three-hour duration.
+470,Palasia,2027-01-07,evening,,Sai (regular),Time could not be read as valid whole-hour slot(s) within the maximum three-hour duration.
+476,Vijay Nagar,09/01/2027,6:30-7:30 pm,Cricket 1,Sai,Time could not be read as valid whole-hour slot(s) within the maximum three-hour duration.
+478,PL,2027-01-24,22-23,Turf 2,Shreya,Venue/court combination is not present in the configured venue list.
+489,Palasia,02-01-27,18:15-19:15,rooftop,Rohan,Time could not be read as valid whole-hour slot(s) within the maximum three-hour duration.
+501,PL,12/28/2026,19-20,Terrace,Nikhil (office team),Date or recurring-booking date could not be read using the documented date rules.
+509,Rau,9-Jan-27,7pm,cricket,Nikhil (Sunday group),Phone number is missing or does not match the Indian mobile-number validation rule.
+517,PL,Sat,18:00-19:00,,Aarav (regular),Date or recurring-booking date could not be read using the documented date rules.
+518,VN,10/01/2027,8am-9am,Box 2,Sanjay (college group),Phone number is missing or does not match the Indian mobile-number validation rule.
+519,VN,22/01/2027,11-12 am,Cricket 1,Tejas,Time could not be read as valid whole-hour slot(s) within the maximum three-hour duration.
+522,RAU,31/11/2026,6pm-7pm,Box,Aditi (office team),Date or recurring-booking date could not be read using the documented date rules.

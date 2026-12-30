@@ -1,0 +1,13 @@
+row_no,venue,date,time,court,customer,reason
+914,RAU,19 Dec,6pm-7pm,Badminton,Neha,Unknown court: Badminton is not listed for Rau.
+915,RAU,31 Nov,6-7 pm,Cricket,Gaurav,Invalid date: 31 November does not exist.
+916,RAU,23 Dec,6:30-7:30 pm,Cricket,Divya,Invalid time: 30-minute slots are not supported; only whole hours are accepted.
+919,PL,19-12-26,19-20,Terrace,Varun,Missing phone number; a valid 10-digit Indian mobile number is required.
+927,VN,19 Dec,6-7 pm,,Lakshya,"Unknown court: Vijay Nagar has two boxes, so a court must be specified."
+928,VN,25/12/2026,11-12 am,Box 1,Nitin,Invalid time: 11 am to 12 am exceeds the maximum three-hour booking duration.
+931,VN,27/12/2026,5-6 pm,Box 1,Deepak,Invalid phone number: it does not contain a valid 10-digit Indian mobile number.
+932,VN,12/19/2026,6-7 pm,Box 2,Juhi,"Invalid date: numeric dates are day-first, so month 19 is invalid."
+933,Bhawarkua,19/12/2026,6-7 pm,Box 1,Salman,Unknown venue: Bhawarkua is not in the configured venue list.
+934,VN,28/12/2026,5-9 pm,Box 2,Corporate cup (Vivek),Invalid time: a booking cannot be longer than three hours.
+940,RAU,15 Feb,7pm-8pm,Cricket,Nikhil,Invalid date: a year is required for February dates.
+942,VN,24/12/2026,6-7 pm,Box 1,Hemant,Invalid recurrence: the weekday/date phrase contains extra unreadable text.
